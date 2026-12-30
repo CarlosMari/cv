@@ -168,7 +168,7 @@ export const RESUME_DATA = {
       title: "The Effectiveness of Federated Learning in Seismic Interpretation",
       venue: "IMAGE 2026",
       description:
-        "Studies whether federated training can match centralized models for seismic segmentation while keeping each survey's data private.",
+        "Conference paper on federated learning for seismic segmentation, keeping each party's survey data local.",
       link: "https://alregib.ece.gatech.edu/image-2026-papers/the-effectiveness-of-federated-learning-in-seismic-interpretation/",
     },
   ],
@@ -195,13 +195,13 @@ export const RESUME_DATA = {
       title: "Yagi-Uda Antenna & PRIME PLC",
       area: "RF / DSP",
       description:
-        "Characterized a Yagi-Uda antenna with S-parameters, and implemented the PRIME powerline communication standard in MATLAB.",
+        "Worked with S-parameters on a Yagi-Uda antenna, and implemented the PRIME powerline communication standard in MATLAB.",
     },
     {
       title: "Machine Learning on Edge Hardware",
       area: "Embedded · UT Austin",
       description:
-        "Deployed ONNX models on Raspberry Pi and Odroid boards under latency and power constraints. Placed 1st in class.",
+        "Ran ONNX models on Raspberry Pi and Odroid boards. Placed 1st in class.",
     },
   ],
   projects: [
