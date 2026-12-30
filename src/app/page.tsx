@@ -42,7 +42,10 @@ export default function Page() {
                   size="icon"
                   asChild
                 >
-                  <a href={`mailto:${RESUME_DATA.contact.email}`}>
+                  <a
+                    href={`mailto:${RESUME_DATA.contact.email}`}
+                    aria-label="Email"
+                  >
                     <MailIcon className="size-4" />
                   </a>
                 </Button>
@@ -56,7 +59,7 @@ export default function Page() {
                   size="icon"
                   asChild
                 >
-                  <a href={social.url}>
+                  <a href={social.url} aria-label={social.name}>
                     <social.icon className="size-4" />
                   </a>
                 </Button>
@@ -81,6 +84,35 @@ export default function Page() {
           <p className="text-pretty font-mono text-sm text-muted-foreground">
             {RESUME_DATA.summary}
           </p>
+        </Section>
+        <Section>
+          <h2 className="text-xl font-bold">Research</h2>
+          {RESUME_DATA.research.map((item) => (
+            <Card key={item.title}>
+              <CardHeader>
+                <h3 className="font-semibold leading-none">
+                  {"link" in item ? (
+                    <a
+                      className="hover:underline"
+                      href={item.link}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      {item.title}
+                    </a>
+                  ) : (
+                    item.title
+                  )}
+                </h3>
+                <h4 className="font-mono text-sm leading-none text-muted-foreground">
+                  {item.venue}
+                </h4>
+              </CardHeader>
+              <CardContent className="mt-2 text-xs">
+                {item.description}
+              </CardContent>
+            </Card>
+          ))}
         </Section>
         <Section>
           <h2 className="text-xl font-bold">Work Experience</h2>
@@ -153,6 +185,23 @@ export default function Page() {
               return <Badge key={skill}>{skill}</Badge>;
             })}
           </div>
+          <p className="font-mono text-xs text-muted-foreground">
+            Languages: {RESUME_DATA.languages.join(" · ")}
+          </p>
+        </Section>
+
+        <Section>
+          <h2 className="text-xl font-bold">Electronics &amp; Hardware</h2>
+          <div className="-mx-3 grid grid-cols-1 gap-3 print:grid-cols-3 print:gap-2 md:grid-cols-2 lg:grid-cols-3">
+            {RESUME_DATA.electronics.map((item) => (
+              <ProjectCard
+                key={item.title}
+                title={item.title}
+                description={item.description}
+                tags={[item.area]}
+              />
+            ))}
+          </div>
         </Section>
 
         <Section className="print-force-new-page scroll-mb-16">
@@ -169,6 +218,30 @@ export default function Page() {
                 />
               );
             })}
+          </div>
+        </Section>
+
+        <Section className="print:hidden">
+          <h2 className="text-xl font-bold">Contact</h2>
+          <p className="text-pretty font-mono text-sm text-muted-foreground">
+            Open to engineering roles in electronics, ML and software. The
+            best way to reach me is email:{" "}
+            <a
+              className="underline hover:text-foreground"
+              href={`mailto:${RESUME_DATA.contact.email}`}
+            >
+              {RESUME_DATA.contact.email}
+            </a>
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {RESUME_DATA.contact.social.map((social) => (
+              <Button key={social.name} variant="outline" size="sm" asChild>
+                <a href={social.url} target="_blank" rel="noreferrer">
+                  <social.icon className="mr-2 size-4" />
+                  {social.name}
+                </a>
+              </Button>
+            ))}
           </div>
         </Section>
       </section>
