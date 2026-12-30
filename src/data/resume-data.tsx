@@ -11,9 +11,9 @@ export const RESUME_DATA = {
   location: "Atlanta, GA, USA, ET",
   locationLink: "https://www.google.com/maps/place/Atlanta,+GA",
   about:
-    "Graduate Engineering Student",
+    "Electronics & Machine Learning Engineer · MS ECE, Georgia Tech",
   summary:
-    "Currently doing research on the privacy and personalization in FL",
+    "Engineer with graduate study in ECE at Georgia Tech and telecommunication engineering at Comillas ICAI. My research applies machine learning where data is sensitive, from privacy-preserving federated learning to AI for health. I also work at the hardware level: RTL design in VHDL, cleanroom microelectronics and lab bench work. Most recently I was a Product Engineer at Invopop (YC 23), writing Go for e-invoicing integrations.",
   avatarUrl: "https://avatars.githubusercontent.com/u/97597629?v=4",
   personalWebsiteUrl: "carlosmari.com",
   contact: {
@@ -47,7 +47,7 @@ export const RESUME_DATA = {
       school: "Georgia Institute of Technology",
       degree: "MSc in Electrical and Computer Engineering, Thesis Option",
       gpa: "4.0",
-      coursework: "Microelectronics, Optoelectronics, Advanced Wireless Networks",
+      coursework: "Thesis: Privacy-Personalization Trade-off in Federated Learning. Coursework: Microelectronics, Optoelectronics, Advanced Wireless Networks",
       start: "2025",
       end: "2026",
     },
@@ -86,7 +86,17 @@ export const RESUME_DATA = {
       start: "May 2026",
       end: "July 2026",
       description:
-        "Led the integration of the Danish e-invoicing network NemHandel.",
+        "Led the integration of NemHandel, Denmark's national e-invoicing network, into Invopop's platform, written in Go. Triaged and fixed customer support issues across the Go and Python codebases.",
+    },
+    {
+      company: "OLIVES Lab, Georgia Tech",
+      link: "https://alregib.ece.gatech.edu",
+      badges: [],
+      title: "Graduate Researcher",
+      start: "2025",
+      end: "2026",
+      description:
+        "Research on federated learning for seismic interpretation, published at IMAGE 2026. Master's thesis on the privacy-personalization trade-off in federated learning.",
     },
     {
       company: "Instituto de Investigación Tecnológica",
@@ -132,22 +142,69 @@ export const RESUME_DATA = {
     "JavaScript",
     "ONNX",
     "Go",
-    "FastAPI"
+    "FastAPI",
+    "C++",
+    "CUDA",
+    "MATLAB",
+    "SQL",
+    "Docker",
+    "FPGA",
+  ],
+  languages: ["Spanish (native)", "Catalan (native)", "English (C2)"],
+  research: [
+    {
+      title: "Privacy-Personalization Trade-off in Federated Learning",
+      venue: "MS Thesis · Georgia Tech, OLIVES Lab",
+      description:
+        "Personalized federated learning for cross-silo seismic interpretation when the parties don't trust each other. Combines split learning, knowledge personalization and information-bottleneck / differential-privacy defenses, and measures leakage against feature-inversion attacks.",
+    },
+    {
+      title: "AI for Health",
+      venue: "MSc Thesis (TFM) · Comillas ICAI",
+      description:
+        "Master's thesis in telecommunication engineering applying machine learning to healthcare. Defense scheduled for January 2027.",
+    },
+    {
+      title: "The Effectiveness of Federated Learning in Seismic Interpretation",
+      venue: "IMAGE 2026",
+      description:
+        "Conference paper on federated learning for seismic segmentation, keeping each party's survey data local.",
+      link: "https://alregib.ece.gatech.edu/image-2026-papers/the-effectiveness-of-federated-learning-in-seismic-interpretation/",
+    },
+  ],
+  electronics: [
+    {
+      title: "RISC32 CPU in VHDL",
+      area: "Digital design / RTL",
+      description:
+        "Designed the datapath and control logic of a 32-bit RISC processor at register-transfer level and verified instruction execution in simulation. Also programmed FPGAs.",
+    },
+    {
+      title: "Cleanroom & LED Fabrication",
+      area: "Microelectronics / optoelectronics",
+      description:
+        "Hands-on cleanroom work in a Georgia Tech microelectronics lab, including LED manufacturing, alongside graduate coursework in optoelectronics.",
+    },
+    {
+      title: "Analog & Transistor-Level Circuits",
+      area: "Analog / IC design",
+      description:
+        "Transistor-level and IC design labs, AM radio receivers, and bench work with oscilloscopes, spectrum analyzers and SMT soldering.",
+    },
+    {
+      title: "Yagi-Uda Antenna & PRIME PLC",
+      area: "RF / DSP",
+      description:
+        "Worked with S-parameters on a Yagi-Uda antenna, and implemented the PRIME powerline communication standard in MATLAB.",
+    },
+    {
+      title: "Machine Learning on Edge Hardware",
+      area: "Embedded · UT Austin",
+      description:
+        "Ran ONNX models on Raspberry Pi and Odroid boards. Placed 1st in class.",
+    },
   ],
   projects: [
-    {
-      title: "The Effectiveness of Federated Learning in seismic interpretation",
-      techStack: [
-        "PyTorch",
-        "Python",
-      ],
-      description: "Presented at IMAGE26",
-      logo: ConsultlyLogo,
-      link: {
-        label: "Federated Learning",
-        href: "https://alregib.ece.gatech.edu/image-2026-papers/the-effectiveness-of-federated-learning-in-seismic-interpretation/",
-      },
-    },
     {
       title: "sop-runtime: Reliable LLM Agents from YAML Procedures",
       techStack: [
@@ -210,7 +267,7 @@ export const RESUME_DATA = {
         "PyTorch",
         "Python",
       ],
-      description: "As part of my Capstone Project currently developing a Hierarchical Federated Learning framework based on the flower framework.",
+      description: "Capstone project: a hierarchical federated learning framework built on Flower.",
       logo: ConsultlyLogo,
       link: {
         label: "FL Framework",
